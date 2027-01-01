@@ -1,0 +1,40 @@
+name: Update NDTV LANKA EPG
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 19 * * *' # 00:30 Asia/Colombo
+  push:
+    branches: [main]
+    paths:
+      - 'epg/schedule.csv'
+      - 'epg/generate_epg.py'
+      - 'epg/test_generate_epg.py'
+      - '.github/workflows/update-epg.yml'
+permissions:
+  contents: write
+concurrency:
+  group: ndtvlanka-epg
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test generator
+        run: python3 -m unittest discover -s epg -p 'test_*.py'
+      - name: Generate verified XMLTV
+        run: python3 epg/generate_epg.py
+      - name: Publish EPG if changed
+        run: |
+          git add -- epg/ndtvlanka.xml
+          if git diff --cached --quiet; then
+            echo "No EPG changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update NDTV LANKA programme guide"
+          git push origin main
