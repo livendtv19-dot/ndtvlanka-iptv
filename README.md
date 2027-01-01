@@ -8,7 +8,7 @@ Open the [M3U playlist](https://raw.githubusercontent.com/livendtv19-dot/ndtvlan
 
 ## Electronic Program Guide (EPG)
 
-[XMLTV feed](https://raw.githubusercontent.com/livendtv19-dot/ndtvlanka-iptv/main/epg/ndtvlanka.xml) · Time zone: Asia/Colombo (UTC+05:30). Channel metadata is available; programme listings are pending the confirmed broadcast schedule. Add the XMLTV URL as the EPG source in compatible IPTV players. See [EPG setup](epg/README.md).
+[XMLTV feed](https://raw.githubusercontent.com/livendtv19-dot/ndtvlanka-iptv/main/epg/ndtvlanka.xml) · Time zone: Asia/Colombo (UTC+05:30). Automatic schedule-driven generation is configured; programme listings are pending the confirmed broadcast schedule. Edit [the schedule](epg/schedule.csv) to publish confirmed Tamil and English programme listings. Add the XMLTV URL as the EPG source in compatible IPTV players. See [EPG setup](epg/README.md).
 
 ## Channel information
 
