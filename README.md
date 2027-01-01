@@ -11,7 +11,7 @@ Open the [M3U playlist](https://raw.githubusercontent.com/livendtv19-dot/ndtvlan
 - Channel: NDTV Lanka
 - Country: Sri Lanka (LK)
 - Language: Tamil
-- Channel ID: NDTVLanka.lk (proposed)
+- Channel ID: NDTVLANKA.lk (IPTV-ORG channel ID)
 - Website: https://www.ndtvlanka.lk
 - [Official logo](https://www.ndtvlanka.lk/wp-content/uploads/2026/10/NDTVLANKA-LOGO-PNG-1.png)
 - [Channel metadata](channels.json)
