@@ -6,6 +6,10 @@ Official NDTV Lanka Television – Live IPTV Streaming, M3U Playlist and Channel
 
 Open the [M3U playlist](https://raw.githubusercontent.com/livendtv19-dot/ndtvlanka-iptv/main/ndtvlanka.m3u) in an HLS-compatible IPTV player (for example, VLC).
 
+## Electronic Program Guide (EPG)
+
+[XMLTV feed](https://raw.githubusercontent.com/livendtv19-dot/ndtvlanka-iptv/main/epg/ndtvlanka.xml) · Time zone: Asia/Colombo (UTC+05:30). Channel metadata is available; programme listings are pending the confirmed broadcast schedule. Add the XMLTV URL as the EPG source in compatible IPTV players. See [EPG setup](epg/README.md).
+
 ## Channel information
 
 - Channel: NDTV Lanka
