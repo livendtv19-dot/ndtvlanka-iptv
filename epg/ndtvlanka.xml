@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv source-info-name="NDTV LANKA Television" source-info-url="https://www.ndtvlanka.lk/" generator-info-name="NDTV LANKA EPG">
+  <channel id="NDTVLANKA.lk">
+    <display-name lang="en">NDTV LANKA</display-name>
+    <icon src="https://www.ndtvlanka.lk/wp-content/uploads/2026/10/NDTVLANKA-LOGO-PNG-1.png"/>
+    <url>https://www.ndtvlanka.lk/</url>
+  </channel>
+  <!-- Programme listings will be added after the station supplies its verified schedule. -->
+</tv>
