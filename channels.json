@@ -1,0 +1,14 @@
+[
+  {
+    "id": "NDTVLanka.lk",
+    "name": "NDTV Lanka",
+    "country": "LK",
+    "languages": [
+      "tam"
+    ],
+    "website": "https://www.ndtvlanka.lk",
+    "logo": "https://www.ndtvlanka.lk/wp-content/uploads/2026/10/NDTVLANKA-LOGO-PNG-1.png",
+    "stream_url": "https://bk7l2699yx53-hls-live.5centscdn.com/Mainstream/d9ff71ddc33cff89ee9f68c602688427.sdp/playlist.m3u8",
+    "stream_format": "HLS"
+  }
+]
