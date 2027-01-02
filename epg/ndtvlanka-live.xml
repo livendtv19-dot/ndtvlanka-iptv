@@ -5,7 +5,7 @@
     <display-name lang="ta">NDTV LANKA தொலைக்காட்சி</display-name>
     <icon src="https://www.ndtvlanka.lk/wp-content/uploads/2026/10/NDTVLANKA-LOGO-PNG-1.png" />
   </channel>
-  <programme channel="NDTVLANKA.lk" start="20270102082525 +0000" stop="20270102111112 +0000">
+  <programme channel="NDTVLANKA.lk" start="20270102082656 +0000" stop="20270102111242 +0000">
     <title lang="en">Ghilli (2004)</title>
     <desc lang="ta">VLC ஒளிபரப்புத் தகவலை அடிப்படையாகக் கொண்ட மதிப்பீட்டு நேரம். இடைவேளைகளால் நேரம் மாறலாம்.</desc>
     <desc lang="en">Estimated times from VLC playback. Pauses and interruptions may change the broadcast times.</desc>
