@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "mode": "LIVE",
+  "title_en": "Approved event title",
+  "title_ta": "அங்கீகரிக்கப்பட்ட நிகழ்ச்சித் தலைப்பு",
+  "valid_from_utc": "2027-01-02T06:00:00Z",
+  "valid_until_utc": "2027-01-02T08:00:00Z",
+  "planned_end_utc": ""
+}
